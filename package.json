@@ -1,0 +1,15 @@
+{
+  "name": "projectupdate-lite",
+  "version": "0.1.0",
+  "description": "A lightweight project operator brief and approval queue starter.",
+  "type": "module",
+  "bin": {
+    "projectupdate-lite": "./bin/projectupdate-lite.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/projectupdate-lite.mjs",
+    "demo": "node ./bin/projectupdate-lite.mjs --demo",
+    "check": "node ./bin/projectupdate-lite.mjs --demo"
+  },
+  "license": "MIT"
+}
